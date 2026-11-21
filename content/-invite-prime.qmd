@@ -1,5 +1,12 @@
 ## Inviting and Priming
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 With your bold purpose in mind, you can turn next to identifying and priming your participants. Ask yourself:
 
 - Who needs to be in the room?

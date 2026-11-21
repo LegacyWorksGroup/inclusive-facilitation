@@ -1,5 +1,12 @@
 ## Active Listening
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 Cultivating the presence and skills to be a good active listener will support your facilitation throughout all stages of group decision making. Active listening is listening to understand, rather than react. Try these active listening practices:
 
 1. Be fully present

@@ -1,5 +1,12 @@
 ## Power Dynamics
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 Power dynamics – the ways in which power works in a setting – can either derail a process and negatively impact relationships for years, or produce more shared power and capacity to get things done. The outcome depends on how well we plan (including what happens within and outside of meetings and how well we attend to power dynamics and facilitate in the moment).
 
 Power — the capacity to get things done — is neither positive nor negative in and of itself. There are healthy exercises of power that focus on growing power to achieve positive outcomes by building “power with” others. Unhealthy power is focused on establishing “power over” others or concentrating power in a few.

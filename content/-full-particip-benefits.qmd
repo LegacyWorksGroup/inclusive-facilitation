@@ -1,5 +1,12 @@
 ## Benefits of Enabling Full Participation
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 So what is an effective meeting? It's one that achieves your purpose, taps the full potential of the group, and wastes no one’s time. Reaching that bar will take some intention!
 
 Good meetings promote: 

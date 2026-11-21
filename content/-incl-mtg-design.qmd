@@ -1,5 +1,12 @@
 ## Inclusive Meeting Design
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 > _Facilitating access, inclusion, and belonging begins long before the meeting._
 
 **It starts with recognizing the power of convening.** From the moment you decide to convene a group, you and whoever is planning with you are wielding power. Power to decide what success looks like, who to invite, and what's on the agenda. Your earliest visioning and design conversations can be a chance to build collaborative "power with" rather than "power over" the people who may participate in or be affected by your project.

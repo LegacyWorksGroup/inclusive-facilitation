@@ -1,5 +1,12 @@
 ## Making it Through the Groan Zone
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 It's natural for groups to go through a period of confusion and frustration as they struggle to integrate their different perspectives into a shared framework of understanding (Kaner et al. 2014). The goal is to get the group across this no man's land between divergent thinking and convergence known as the ["groan zone"](https://i2insights.org/2019/05/28/collaboration-groan-zone/). In the groan zone, the group leader or facilitator's job is to keep the group from getting frustrated and shutting down.  
 
 While the groan zone can be challenging, it can also be an extremely fruitful and creative stage. Here in the messy middle of a group process, an open and flexible mindset and a process that invites participants to engage in emergent thinking can enable true innovation. Emergent thinking builds upon ideas generated in the divergent thinking stage, recombining or adapting them in novel ways. It seeks to identify patterns and make meaning in the face of complexity and uncertainty. Done well, _emergent thinking enables a group to adapt, sense opportunities, and generate new and exciting ideas._

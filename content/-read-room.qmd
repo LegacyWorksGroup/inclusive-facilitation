@@ -1,5 +1,12 @@
 ## Reading the Room
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 David Kantor's Four Player Model is a helpful tool for diagnosing "stuck" patterns of communication, (including entrenched debate and polite discussion), and interceding to help shift to a more productive pattern. 
 
 Based on over 30 years of observation and study of face-to-face communication in many groups, Kantor developed the Four Player Model and a broader theory of Structural Dynamics. The model identifies four actions of effective communication:

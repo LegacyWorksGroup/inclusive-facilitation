@@ -1,5 +1,12 @@
 ## Practice the Four Player Model 
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 Three ways you can practice:
 
 - **Reflective Replay:** Think of a recent challenging team meeting. Map out who played which role. Identify which role was missing.

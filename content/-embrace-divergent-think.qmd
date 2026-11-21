@@ -1,5 +1,12 @@
 ## Embracing Divergent Thinking
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 The first stage of group decision making is divergent thinking (Kaner et al. 2014). Confronted with a new, complex topic, the group will gradually move from the safe territory of familiar opinions into sharing their diverse perspectives and exploring new ideas. This can feel like the group process is devolving away from what was assumed to be shared agreement about purpose or direction, but it is actually a critical part of the collaborative process.
 
 When a diverse group comes together to work on a complex problem, their views are likely to diverge widely across many dimensions from problem definition to priorities to approaches to the definition of success. But you can tap that divergent thinking to generate entirely new ideas and options that emerge through the group's productive struggle for mutual understanding.

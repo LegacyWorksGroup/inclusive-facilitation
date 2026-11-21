@@ -1,5 +1,12 @@
 ## Access, Inclusion and Belonging
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 The Othering & Belonging Institute’s definition of belonging is a beautiful place to start. Belonging is having the right to fully participate in and co-create the world you live in. Belonging means your story is fully seen and valued. Belonging means having the right to make demands on systems and structures. Belonging is being respected as an equal human being with full dignity.
 
 According to the Othering & Belonging Institute, "Belonging is both a feeling and a practice—something we experience personally and something we create collectively." Access and inclusion are steps along the way. We can illustrate this with a gardening metaphor. 

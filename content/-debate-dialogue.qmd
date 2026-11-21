@@ -1,5 +1,12 @@
 ## Moving from Debate to Dialogue
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 Before we dive into the diamond model, let's distinguish four different forms of discourse and how they play into participatory decisionmaking. **Dialogue** is a collaborative effort to understand and learn from each other. **Debate**, on the other hand, is an oppositional effort to convince the other side that you are right. **Skillful discussion** has informed, objective decisions as its goal. **Polite discussion**, by contrast, often masks the fact that decisions are being made based on relationships and feelings rather than evidence. See the tabs below for more on how these styles differ.
 
 

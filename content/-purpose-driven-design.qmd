@@ -1,5 +1,12 @@
 ## Purpose Driven Process Design
 
+:::{.callout-note icon="false" collapse="true"}
+## {{< fa video >}} Section Recording
+
+_Relevant recording to be added; stay tuned!_
+
+:::
+
 Good meeting design starts with understanding your purpose and desired outcomes, as well as your participants. Do you need to share or gather information? Have a discussion? Reach a decision? Connect? Celebrate? Kickoff or bring to a close?
 
 In The Art of Gathering, Priya Parker encourages us to not skip over the important first step of deciding why we are gathering and committing to a bold, sharp purpose. If we skip this step, she warns, we may let old assumptions dictate the form or our gathering and miss opportunities to create more powerful experiences for ourselves and our participants. Parker reminds us that a category - like weekly staff meeting, book club, board meeting, or networking event is _not_ a purpose. 
