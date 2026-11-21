@@ -1,0 +1,13 @@
+## Tool Highlight: Polls, Check-ins, and Think-Pair-Share
+
+**Polls** are useful tools for collecting input. They can be deployed synchronously or asynchronously, anonymously or not. Consider using them before a meeting to understand the group's starting point and help shape the content. Use them during a meeting to collect real time data. Or use them after a meeting to gather feedback. Zoom's integrated polling is simple but effective. Other options include slido, mentimeter, and google forms.
+
+**Check-ins** introduce a little humanity into your meeting and get people warmed up for interaction. Make them a regular part of your meeting culture. Simple prompt options include:
+
+- What's something you are feeling grateful for today?
+- One word or phrase for how you are showing up today
+- A bright spot from your week
+
+Or design a prompt that helps people begin to connect with the content of the meeting through reflecting on a related personal experience. Provide time for personal connection at the beginning and throughout your meeting. When designing breakout groups, build in five minutes for people to check in with each other. Many will do it anyway, and building in this time helps build group cohesion and trust.
+
+**Think-Pair-Share** is a common teaching tool that is very effective for engaging groups in reflection and discussion. Starting with individual reflection suits those who like to process ideas in quiet. Discussing in pairs allows everyone to share their ideas and learn from each other before highlights are lifted up to the whole group. "[1-2-4-all](https://www.liberatingstructures.com/1-1-2-4-all/)" (sometimes also called "think-pair-square-share") is a related microstructure that can be used to rapidly share and sift ideas in any group of eight or more people. In a virtual setting, to simplify breakout room logistics, it's easiest to just have three levels: individual, breakout groups of 2 or more people, and whole group.

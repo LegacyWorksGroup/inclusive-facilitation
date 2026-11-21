@@ -1,0 +1,59 @@
+## Making it Through the Groan Zone
+
+It's natural for groups to go through a period of confusion and frustration as they struggle to integrate their different perspectives into a shared framework of understanding (Kaner et al. 2014). The goal is to get the group across this no man's land between divergent thinking and convergence known as the ["groan zone"](https://i2insights.org/2019/05/28/collaboration-groan-zone/). In the groan zone, the group leader or facilitator's job is to keep the group from getting frustrated and shutting down.  
+
+While the groan zone can be challenging, it can also be an extremely fruitful and creative stage. Here in the messy middle of a group process, an open and flexible mindset and a process that invites participants to engage in emergent thinking can enable true innovation. Emergent thinking builds upon ideas generated in the divergent thinking stage, recombining or adapting them in novel ways. It seeks to identify patterns and make meaning in the face of complexity and uncertainty. Done well, _emergent thinking enables a group to adapt, sense opportunities, and generate new and exciting ideas._
+
+:::{.callout-note icon="false"}
+#### Activity: Rapid Brainstorm
+
+A variety of factors and dynamics can impede emergent thinking and make the groan zone especially challenging. What have you observed?
+
+:::
+
+:::{.panel-tabset}
+### Techniques for Fostering Emergent Thinking
+
+Some useful techniques for navigating the groan zone and fostering emergent thinking include:
+
+- Cultivating presence and patience 
+- Active listening
+- Building shared understanding via translation (e.g. across different ways of knowing), metacognition (thinking about how you are thinking), and inquiry 
+- Exploring new information, models, and ways of presenting information
+- Creating categories to reveal structure and allow sorting and prioritization of ideas
+- Combining or recombining ideas or methods to yield new approaches
+- Working together to separate facts from opinions
+- Carefully examining language, e.g. by looking word by word at a key statement or question that is being debated and asking what questions each word raises
+- Capturing side issues in writing and reserving time to revisit these – taking the tangents seriously is a critical part of letting participants know you value their contributions
+- Examining how proposed ideas might affect each individual or organization in the group
+- Honoring objections to the process and asking for suggestions
+- Addressing power imbalances and elevating voices from the "edge" 
+
+### Common Barriers to Emergent Thinking
+
+Some typical obstacles to emergent thinking include:
+ 
+- Differences in training, background, and vocabulary that impede understanding
+- Analysis paralysis - getting lost in the weeds of endless analysis and detail
+- Polarization - opposite camps anchored in
+- Power dynamics that squelch creative contributions from the "edges"
+- Avoidance of a deeper issue impeding collaboration (e.g. lack of trust)
+- Turf wars, competition
+- Risk aversion, perception management, fear of failure / getting it wrong
+- Confirmation bias and resistance to ideas that challenge group identity and beliefs
+
+:::
+
+If you find the conversation getting off track or the dynamics becoming difficult, useful techniques that allow you to remain committed to being supportive and respectful of all group members (including ones you might experience as "difficult") include:
+ 
+- Reminding individuals of the larger purpose of the group and reconnecting them to their own personal reasons for caring about and working on the issue, e.g. by inviting them to take a moment to reflect or to restate what success looks like
+- Focusing on common ground and areas of potential alignment
+- Inviting constructive opposition - ask the critic to say what they can support about a given proposal and what they would like to see changed or discussed further (see [Reading the Room](https://legacyworksgroup.github.io/inclusive-facilitation/content/meetings.html#reading-the-room) for more tips)
+- Switching the participation format (e.g., going to breakout groups, brainstorming, a go-around, or individual writing)
+- Taking a break
+- Stepping out of the content and addressing the process (i.e., making a [bystand move](https://legacyworksgroup.github.io/inclusive-facilitation/content/meetings.html#reading-the-room))
+- Educating members about group dynamics and asking them to reflect on how they are showing up
+- Encouraging more people to participate
+- Reframing the discussion, e.g. by surfacing underlying issues, and/or focusing on concrete actions that the group can take to resolve the conflict
+ 
+Don't get discouraged by the groan zone. Misunderstanding and miscommunication are normal parts of the process of collaboration. And even more importantly, "the act of working through these misunderstandings is what builds the foundation for sustainable agreements [and]… meaningful collaboration" (Kaner et al. 2014).

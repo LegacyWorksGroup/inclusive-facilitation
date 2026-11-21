@@ -1,0 +1,33 @@
+## Purpose Driven Process Design
+
+Good meeting design starts with understanding your purpose and desired outcomes, as well as your participants. Do you need to share or gather information? Have a discussion? Reach a decision? Connect? Celebrate? Kickoff or bring to a close?
+
+In The Art of Gathering, Priya Parker encourages us to not skip over the important first step of deciding why we are gathering and committing to a bold, sharp purpose. If we skip this step, she warns, we may let old assumptions dictate the form or our gathering and miss opportunities to create more powerful experiences for ourselves and our participants. Parker reminds us that a category - like weekly staff meeting, book club, board meeting, or networking event is _not_ a purpose. 
+
+Once you understand why you need to meet (your purpose) and what you want to accomplish (the specific outcomes you are driving toward), you can turn to how you will accomplish your purpose (i.e. the format, agenda of activities, timings, and tech) and who will play what roles. All your choices should flow from your particular purpose. 
+
+A good rule of thumb is to allow 2-3x as much time to plan a meeting as its duration. 
+
+<p align="center">
+<img src="images/meeting-design-questions.png" alt="Figure separating meeting planning into 'why, what, how, and who' facets" width="95%"/>
+</p>
+
+::: {.callout-note icon="false"}
+### Activity: Defining Your Purpose for Meeting
+
+**Part 1**
+
+On your own, think about an upcoming meeting that hasn't yet been planned
+
+- _Why will you be meeting? What is the purpose of the meeting?_ 
+
+**Part 2**
+
+In your pair:
+
+- Interview your partner using the [Nine Whys](https://www.liberatingstructures.com/3-nine-whys/) format. Keep digging by asking more Why questions until you both feel like you understand the fundamental purpose of the meeting. 
+    - Help your partner to write a single sentence that captures the bold purpose for their meeting 
+    - Help them identify 1-3 intended outcomes to capture what they specifically hope to achieve in the meeting
+- Switch roles
+
+:::
