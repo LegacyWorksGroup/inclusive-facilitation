@@ -35,6 +35,10 @@ _Icon legend: [Values = {{< fa heart >}}]{.cc-value} | [Skills = {{< fa wand-mag
 
 {{< include -participatory-decisions.qmd >}}
 
+<div style="display: flex; justify-content: center;"> 
+<iframe width="560" height="380" src="https://docs.google.com/presentation/d/1EdHOUOFP6sYGRUE7RAxGwTCsPBMolYizuIYbQ7BuDKY/preview?" frameborder="0" allowfullscreen></iframe>
+</div> 
+
 {{< include -debate-dialogue.qmd >}}
 
 {{< include -active-listen.qmd >}}
